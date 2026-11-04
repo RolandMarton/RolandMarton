@@ -102,6 +102,7 @@ Private, but fun 🔒:
 - **Occasion Site Factory**: a self-service gift-page product on Next.js. Pick a template and a package, customize it, and get a live shareable page. `2026`
 - **Design Automation System**: a local website builder pipeline. A prompt file goes in, a fully rendered, browser-checked site comes out. `2026`
 - **Agent Guides**: my engineering handbook and automation for running many parallel development workstreams. Standards, quality gates, and review and release tooling in one place. `2026`
+- **agent-guides-starter**: a setup kit you hand to your own AI: it asks what you need, lets you tick the parts you want, and builds your own engineering handbook and memory backup from scratch. `2026`
 - **React and WordPress boilerplates**: the starters every new site of mine begins from (React 19 + Vite, Sass or Styled Components, native WordPress block themes). `2026`
 <br>
 
