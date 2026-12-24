@@ -27,6 +27,10 @@ I'm a software engineer with experience in frontend development using TypeScript
 
 One unbroken fall: from six kilometres up into a leaf, a poppy or a beating heart, down to its cells and its molecules. Every picture below is drawn live by code in raw WebGL2, with no library. In progress `2026`
 
+| 🌿 Into a leaf | 🫀 Into a beating heart |
+| :---: | :---: |
+| ![The fall into a poplar leaf, from the sky down to one atom of magnesium](images/descent-leaf.webp) | ![The fall into a runner's heart, from the sky down to one atom of iron](images/descent-heart.webp) |
+
 ![Sixteen pictures from Descent: clouds, river, leaf, poppy, root hairs, a pore, a water vessel, chlorophyll; a city, a runner, lungs, a heart, an air sac, red blood cells, haemoglobin, adrenaline](images/descent.jpg)
 
 <br>
