@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Roland 👋</h1>
-<p align="center">Budapest-based software developer. I craft immersive 3D visuals, sleek user interfaces, and dynamic web and mobile applications.</p>
+<p align="center">I used to trace nerve cells by hand. Now, as a software engineer in Budapest, I build living 3D pages, web and mobile apps, and tools that companies run on.</p>
 
 <h3 align="center">Check out my portfolio by clicking on the image!</h3>
 
@@ -15,11 +15,19 @@
 
 ### 👨‍💻 About me
 
-I'm a software developer with experience in frontend development using TypeScript and JavaScript, and in frameworks like React, Angular, Vue, Node.js and Three.js. I came to software from neuroscience research, and I like turning ideas into efficient, scalable and user-friendly solutions.
+I'm a software engineer with experience in frontend development using TypeScript and JavaScript, and in frameworks like React, Angular, Vue, Node.js and Three.js. I came to software from neuroscience research, and I like turning ideas into efficient, scalable and user-friendly solutions.
 
-- **Now:** Software Developer at VOIS (Aug 2025 - present), building internal business applications and data-driven prototypes. 🏆 **Vodafone Stars award** (Sep 2026) for exceptional work on the DealReg app.
+- **Now:** Software Engineer at VOIS (Aug 2025 - present), building internal business applications and data-driven prototypes. 🏆 **Vodafone Stars award** (Sep 2026) for exceptional work on the DealReg app.
 - **Before:** solo developer of Livestocker Pro at LIVESTOCKER (May 2023 - Jun 2025), a Flutter livestock management app for iOS and Android with offline sync and BLE RFID scanning.
 - **Earlier:** Angular developer at Lannfield, Fullstack Developer student at Codecool, and biologist in two neuroscience research groups (MTA-KOKI, MTA-ELTE).
+
+<br>
+
+### 🌍 Descent, from the sky down to the atom
+
+One unbroken fall: from six kilometres up into a leaf, a poppy or a beating heart, down to its cells and its molecules. Every picture below is drawn live by code in raw WebGL2, with no library. In progress `2026`
+
+![Sixteen pictures from Descent: clouds, river, leaf, poppy, root hairs, a pore, a water vessel, chlorophyll; a city, a runner, lungs, a heart, an air sac, red blood cells, haemoglobin, adrenaline](images/descent.jpg)
 
 <br>
 
@@ -72,9 +80,9 @@ Web Apps:
 - [vue-monster-slayer](https://github.com/RolandMarton/vue-monster-slayer) `2022`
 - [react-expense-tracker-app](https://github.com/RolandMarton/react-expense-tracker-app) `2022`
 - [angular-weather-app](https://github.com/RolandMarton/angular-weather-app) `2022 · updated 2023`
-- [el-proyecte-grande-sprint-5-java-Doni002](https://github.com/CodecoolGlobal/el-proyecte-grande-sprint-5-java-Doni002) :star: Aurora, a team-built car sharing platform `2022`
-- [freestyle-javascript-game-javascript-Vargha90](https://github.com/CodecoolGlobal/freestyle-javascript-game-javascript-Vargha90) :star: JavaScript Snake team game `2022`
-- [roguelike-game-python-RolandMarton](https://github.com/CodecoolGlobal/roguelike-game-python-RolandMarton) :star: Python roguelike team game `2021`
+- [el-proyecte-grande-sprint-5-java-Doni002](https://github.com/CodecoolArchive2022/el-proyecte-grande-sprint-5-java-Doni002) :star: Aurora, a team-built car sharing platform `2022`
+- JavaScript Snake :star: a team game, its video is below `2022`
+- Python Roguelike :star: a team game, its video is below `2021`
 
 Mobile Apps:
 - [flutter_chat_app](https://github.com/RolandMarton/flutter_chat_app) :star: `2023`
@@ -96,6 +104,7 @@ Private, but fun 🔒:
 > [!NOTE]
 > These repositories are private, so there are no links. Here is what each one does.
 
+- **Descent**: a biological journey from the sky down to the atom, forest and city, drawn live in raw WebGL2. `2026`
 - **blender-kit**: my shared Blender library for cinematic scenes: render profiles, lighting rigs and a resumable film loop. `2026`
 - **Creative pages**: the publishing pipeline behind my public Creative Pages gallery. It takes finished scroll-story pages, checks them and publishes them with their posters. `2026`
 - **kit3d**: my library of code-built 3D objects on three.js, made for my own sites. `2026`
