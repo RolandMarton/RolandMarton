@@ -3,7 +3,7 @@
 
 <h3 align="center">Check out my portfolio by clicking on the image!</h3>
 
-[![Roland's 3D portfolio](https://user-images.githubusercontent.com/88943189/231744795-c9c524e4-f062-4e7c-ad70-f9061aaeb8e3.png)](https://roland-3dportfolio.netlify.app/)
+[![Roland's portfolio: a living nerve cell, one half of it turning into code](images/portfolio.jpg)](https://roland-3dportfolio.netlify.app/)
 
 <br>
 
